@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/build"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-build",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-build"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.2.post1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "eace0b19aca27549981c07e4d255f8272b05134f35db2aa023e331c224d1c8a5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a46481a0773e3cef4a2d74e53dced3417eea0a6c5d3f63625b10c40f1af6d73"
+        }
+      ],
+      "purl": "pkg:rpm/python3-build@1.2.2.post1-1",
+      "type": "library",
+      "version": "1.2.2.post1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "25ae1da38e6d071da0d47d7229d58cef24852388669e89ce7500ec26e6261b58"
+        }
+      ],
+      "name": "1.2.2.post1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/pypa/build/archive/refs/tags/1.2.2.post1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "1.2.2.post1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "build",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-build"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-build"
+        }
+      ],
+      "purl": "pkg:pypi/build@1.2.2.post1",
+      "type": "library",
+      "version": "1.2.2.post1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/pypa/build"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-build",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-build"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.2.post1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "eace0b19aca27549981c07e4d255f8272b05134f35db2aa023e331c224d1c8a5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5a46481a0773e3cef4a2d74e53dced3417eea0a6c5d3f63625b10c40f1af6d73"
+        }
+      ],
+      "purl": "pkg:rpm/python3-build@1.2.2.post1-1",
+      "type": "library",
+      "version": "1.2.2.post1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
